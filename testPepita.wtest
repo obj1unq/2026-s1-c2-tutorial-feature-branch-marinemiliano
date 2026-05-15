@@ -1,9 +1,10 @@
-import pepita.pepita
+import pepita.*
 
-describe "group of tests for pepita" {
+describe "grupo de test para pepita" {
 
-  test "pepita has initial energy" {
-    assert.equals(100, pepita.energy())
+  test "pepita tiene una energia inicial" {
+
+    assert.equals(100, pepita.energia())
   }
 
 }

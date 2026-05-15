@@ -1,9 +1,13 @@
+
+
+//Requerimiento: traducir al castellano el código disponible en los archivos pepita.wlk y testPepita.wtest
 object pepita {
-  var energy = 100
 
-  method energy() = energy
+  var energia = 100
 
-  method fly(minutes) {
-    energy = energy - minutes * 3
+  method energia() = energia
+
+  method volar(minutos) {
+    energia = energia - minutos * 3
   }
 }
