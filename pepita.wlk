@@ -4,6 +4,7 @@
 object pepita {
 
   var energia = 100
+  var property numero = 1
 
   method energia() = energia
 
